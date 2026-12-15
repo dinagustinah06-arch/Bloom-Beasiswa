@@ -7,8 +7,8 @@ Project UAS Pemrograman Web 1 (Paket G), Program Studi Sistem Informasi, Univers
 ## Identitas Mahasiswa
 | Keterangan | Isi |
 |---|---|
-| Nama | **(isi nama lengkap)** |
-| NIM | **(isi NIM)** |
+| Nama | Dina Gustinah |
+| NIM | 241091700218|
 | Nomor Absensi | 6 |
 | Tema Proyek | Tema 6 - Website Informasi Beasiswa Mahasiswa |
 
@@ -51,14 +51,8 @@ bloom-beasiswa/
     └── banner-desain.jpg
 ```
 
-## Petunjuk Menjalankan
-Karena memakai AJAX, website harus dijalankan lewat server, bukan klik dua kali `index.html`.
-1. Clone atau unduh repository ini.
-2. Buka folder di VS Code, klik kanan `index.html`, pilih **Open with Live Server**.
-3. Atau buka versi online lewat GitHub Pages.
-
 ## Tautan Website
-- GitHub Pages: **(isi tautan)**
+- GitHub Pages: https://dinagustinah06-arch.github.io/Bloom-Beasiswa/
 
 ## Screenshot
 | Komputer | Smartphone |
@@ -69,5 +63,4 @@ Karena memakai AJAX, website harus dijalankan lewat server, bukan klik dua kali 
 - Tautan video: **(isi tautan)**
 
 ## Sumber Gambar
-- Logo Bloom Beasiswa: **(isi: dibuat sendiri / dengan bantuan alat desain apa)**
-- Foto dan ilustrasi pada kartu, hero, dan banner: **(isi sumber masing-masing, misalnya koleksi pribadi / Pinterest / Unsplash)**
+- Foto dan ilustrasi pada kartu, hero, dan banner: pinterest
