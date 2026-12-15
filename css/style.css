@@ -187,8 +187,10 @@ tbody tr:nth-child(even) { background: var(--latar); }
 .footer { background: var(--utama-gelap); color: #fbdbe7; padding: 2.4rem 0; }
 .footer h2 { color: var(--putih); font-size: 1.25rem; }
 .footer address { font-style: normal; line-height: 1.8; }
-.footer-isi { display: flex; justify-content: space-between; gap: 2rem; flex-wrap: wrap; align-items: end; }
-.hak { margin: 0; font-size: .86rem; max-width: 38ch; }
+.footer-kolom { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+.footer-kanan { text-align: right; }
+.footer-kanan p { margin: 0; line-height: 1.8; }
+.hak { margin: 2rem 0 0; padding-top: 1.2rem; border-top: 1px solid rgba(255, 255, 255, .2); text-align: center; font-size: .86rem; }
 .toast { position: fixed; left: 50%; bottom: 1.2rem; transform: translate(-50%, 140%); z-index: 200; max-width: min(92vw, 460px); padding: .8rem 1.3rem; border-radius: 99px; color: var(--putih); background: var(--utama-gelap); font-weight: 500; box-shadow: 0 8px 22px rgba(0, 0, 0, .25); transition: transform .25s; }
 .toast.tampil { transform: translate(-50%, 0); }
 .toast.sukses { background: var(--hijau); }
@@ -207,6 +209,8 @@ tbody tr:nth-child(even) { background: var(--latar); }
   .jadwal time, .jadwal small { grid-column: 1 / -1; }
 }
 @media (max-width: 560px) {
+  .footer-kolom { grid-template-columns: 1fr; }
+  .footer-kanan { text-align: left; }
   .form { grid-template-columns: 1fr; padding: 1.2rem; }
   .toolbar { grid-template-columns: 1fr; }
   .ringkas { gap: 1.2rem; }
