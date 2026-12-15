@@ -47,6 +47,7 @@ bloom-beasiswa/
 └── img/
     ├── logo.png, logo-penuh.jpg, favicon.png
     ├── hero.jpg
+    ├── screenshot-Desktop.png, screenshot-Mobile.png
     ├── card-pemerintah.jpg, card-swasta.jpg, card-lembaga.jpg, card-desain.jpg
     └── banner-desain.jpg
 ```
@@ -57,7 +58,7 @@ bloom-beasiswa/
 ## Screenshot
 | Komputer | Smartphone |
 |---|---|
-| ![Desktop](img/screenshot-desktop.png) | ![Mobile](img/screenshot-mobile.png) |
+| ![Desktop](img/screenshot-Desktop.png) | ![Mobile](img/screenshot-Mobile.png) |
 
 ## Video Tutorial
 - Tautan video: **(isi tautan)**
