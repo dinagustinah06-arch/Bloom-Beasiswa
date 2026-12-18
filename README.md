@@ -55,7 +55,7 @@ bloom-beasiswa/
 - GitHub Pages: https://dinagustinah06-arch.github.io/Bloom-Beasiswa/
 
 ## Video Tutorial
-- Tautan video: **(isi tautan)**
+- Tautan video: https://drive.google.com/drive/folders/1sSlwOGC3puLHLnJKvzDf9pXyn6VDaKMd
 
 ## Sumber Gambar
 - Foto dan ilustrasi pada kartu, hero, dan banner: pinterest
